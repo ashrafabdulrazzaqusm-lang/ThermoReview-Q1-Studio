@@ -1,0 +1,5 @@
+{
+  "name": "ThermoReview Q1 Studio — Thermal Engineering Systematic Review Auditor",
+  "description": "Bilingual (AR/EN) Q1 Systematic Review auditing platform for Thermal Engineering manuscripts (.docx & .pdf), combining deterministic pre-checks, live CrossRef/OpenAlex reference verification, 5-stage sequential Gemini reasoning, interactive PRISMA 2020 flow diagram, and real .docx/.xlsx (live Excel formulas) export.",
+  "requestFramePermissions": []
+}
